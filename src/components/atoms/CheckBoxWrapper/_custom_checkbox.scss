@@ -1,0 +1,78 @@
+// .check-container {
+//   display: block;
+//   position: relative;
+//   padding-left: 35px;
+//   margin-bottom: 16px;
+//   cursor: pointer;
+//   font-size: 22px;
+//   -webkit-user-select: none;
+//   -moz-user-select: none;
+//   -ms-user-select: none;
+//   user-select: none;
+//   line-height: 24px;
+// }
+
+// /* Hide the browser's default checkbox */
+// .check-container input {
+//   position: absolute;
+//   opacity: 0;
+//   cursor: pointer;
+//   height: 0;
+//   width: 0;
+// }
+
+// /* Create a custom checkbox */
+// .checkmark {
+//   position: absolute;
+//   top: -10px;
+//   left: 0;
+//   height: 20px;
+//   width: 20px;
+//   background-color: #fff;
+//   border: 1px solid #c0c4c9;
+//   border-radius: 6px;
+// }
+
+// /* On mouse-over, add a grey background color */
+// .check-container:hover input ~ .checkmark {
+//   background-color: #fff;
+// }
+
+// /* When the checkbox is checked, add a blue background */
+// .check-container input:checked ~ .checkmark {
+//   background-color: #6b66da;
+//   border: 1px solid #6b66da;
+// }
+
+// /* Create the checkmark/indicator (hidden when not checked) */
+// .checkmark:after {
+//   content: "";
+//   position: absolute;
+//   display: none;
+// }
+
+// /* Show the checkmark when checked */
+// .check-container input:checked ~ .checkmark:after {
+//   display: block;
+// }
+
+// /* Style the checkmark/indicator */
+// .check-container .checkmark:after {
+//   left: 7px;
+//   top: 2px;
+//   width: 5px;
+//   height: 11px;
+//   border: solid white;
+//   border-width: 0 2px 2px 0;
+//   -webkit-transform: rotate(45deg);
+//   -ms-transform: rotate(45deg);
+//   transform: rotate(45deg);
+// }
+
+// .MuiDataGrid-columnHeaderTitleContainerContent {
+//   overflow: visible !important;
+// }
+
+// .MuiDataGrid-cell:focus-within {
+//   outline: none !important;
+// }

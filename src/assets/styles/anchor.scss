@@ -1,0 +1,9 @@
+@import '../../assets/styles/variables.scss';
+
+.a-primary {
+  font-weight: 600;
+  font-size: 14px;
+  color: $primary;
+  text-decoration: none;
+  line-height: 20px;
+}

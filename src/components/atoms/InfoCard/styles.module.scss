@@ -1,0 +1,32 @@
+.info_card {
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0px 4px 6px 0px rgba(0, 0, 0, 0.05);
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    
+    max-width: 100%;
+  
+    &:hover {
+      transform: scale(1.05);
+    }
+  
+    transition: transform 0.3s ease-in-out;
+  
+    .info_card_detail {
+      display: flex;
+      flex-direction: column;
+  
+      .heading {
+        font-weight: 600;
+        font-size: 24px;
+      }
+    }
+  }
+
+  @media (min-width : 1600px) {
+     .info_card{
+        width : 250px
+     }
+  }
